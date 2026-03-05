@@ -22,3 +22,10 @@ Este documento te ayuda a determinar que documentacion deberias leer en funcion 
     - Cuando trabajes con cualquier cosa bajo frontend/
     - Cuando necesites saber como arrancar o testear la aplicacion React
     - Cuando trabajes con componentes, servicios o estilos del frontend
+
+- app_docs/feature-4ef45c85-light-blue-background.md
+  - Condiciones:
+    - Cuando se trabaje con estilos globales de la aplicación
+    - Cuando se modifique el archivo frontend/src/index.css
+    - Cuando se necesite cambiar colores de fondo o temas visuales
+    - Cuando se resuelvan problemas relacionados con la apariencia visual global
